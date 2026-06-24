@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ozyth — Haute Couture</title>
+  <title>Ozyth - Haute Couture</title>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1091,77 +1091,6 @@
         btn.classList.add('active');
       });
     });
-
-    // ── CART ─────────────────────────────────────────────────────
-    let cart = [];
-
-    function openCart() {
-      document.getElementById('cartOverlay').classList.add('open');
-      document.getElementById('cartDrawer').classList.add('open');
-    }
-    function closeCart() {
-      document.getElementById('cartOverlay').classList.remove('open');
-      document.getElementById('cartDrawer').classList.remove('open');
-    }
-    function addToCart(name, price, size) {
-      cart.push({ name, price, size });
-      renderCart();
-      openCart();
-    }
-    function removeFromCart(idx) {
-      cart.splice(idx, 1);
-      renderCart();
-    }
-    function renderCart() {
-      const container = document.getElementById('cartItems');
-      const footer    = document.getElementById('cartFooter');
-      const cartBtn   = document.querySelector('.nav-cart');
-      cartBtn.textContent = `Cart (${cart.length})`;
-
-      if (!cart.length) {
-        container.innerHTML = '<p class="cart-empty">Your wardrobe is empty.</p>';
-        footer.style.display = 'none';
-        return;
-      }
-      footer.style.display = 'block';
-      container.innerHTML = cart.map((item, i) => `
-        <div class="cart-item">
-          <div style="width:80px;height:100px;background:#1a1a1a;flex-shrink:0;"></div>
-          <div class="cart-item-details">
-            <div class="cart-item-name">${item.name}</div>
-            <div class="cart-item-variant">Size: ${item.size}</div>
-            <div class="cart-item-price">${item.price}</div>
-          </div>
-          <button class="cart-item-remove" onclick="removeFromCart(${i})">×</button>
-        </div>
-      `).join('');
-      document.getElementById('cartTotal').textContent = cart[cart.length - 1].price;
-    }
-
-    // ── CHECKOUT ─────────────────────────────────────────────────
-    function openCheckout() {
-      closeCart();
-      document.getElementById('checkoutModal').classList.add('open');
-      document.getElementById('checkoutContent').style.display = 'block';
-      document.getElementById('confirmContent').style.display  = 'none';
-    }
-    function closeCheckout() {
-      document.getElementById('checkoutModal').classList.remove('open');
-    }
-    function placeOrder() {
-      document.getElementById('checkoutContent').style.display = 'none';
-      document.getElementById('confirmContent').style.display  = 'block';
-      cart = [];
-      renderCart();
-    }
-
-    // Card number formatting
-    const cardNum = document.getElementById('cardNum');
-    if (cardNum) {
-      cardNum.addEventListener('input', e => {
-        e.target.value = e.target.value.replace(/\D/g,'').replace(/(.{4})/g,'$1 ').trim();
-      });
-    }
   </script>
 </body>
 </html>
