@@ -1,0 +1,41 @@
+New Arrivals
+
+<div class="divider"></div>
+
+    <!-- SHOP GRID -->
+    <section>
+      <p class="section-eyebrow reveal">The Edit</p>
+      <h2 class="section-title reveal">New <em>Arrivals</em></h2>
+      <div class="grid grid-4" style="margin-top:60px;">
+        <div class="grid-item sq">
+          <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&q=80" alt="Robe Ivoire" />
+          <div class="grid-item-label">
+            <h3>Robe Ivoire</h3>
+            <p>€ 2,850</p>
+          </div>
+        </div>
+        <div class="grid-item sq">
+          <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=500&q=80" alt="Veste Soie" />
+          <div class="grid-item-label">
+            <h3>Veste Soie</h3>
+            <p>€ 1,950</p>
+          </div>
+        </div>
+        <div class="grid-item sq">
+          <img src="https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?w=500&q=80" alt="Pantalon Lune" />
+          <div class="grid-item-label">
+            <h3>Pantalon Lune</h3>
+            <p>€ 1,200</p>
+          </div>
+        </div>
+        <div class="grid-item sq">
+          <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=500&q=80" alt="Blouse Éther" />
+          <div class="grid-item-label">
+            <h3>Blouse Éther</h3>
+            <p>€ 890</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
